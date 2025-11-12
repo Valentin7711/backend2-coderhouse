@@ -1,0 +1,10 @@
+<h2>Bienvenido, {{user.name}}!</h2>
+<p>Tu rol es: <strong>{{user.role}}</strong></p>
+
+{{#if isAdmin}}
+  <p>Acceso total al sistema (modo administrador).</p>
+{{else}}
+  <p>Visualizando productos como usuario estándar.</p>
+{{/if}}
+
+<a href="/users/logout">Cerrar sesión</a>
